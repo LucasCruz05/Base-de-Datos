@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+<title>Cuestionario</title>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<meta name="author" content="Lucas Cruz" />
+<meta name="description" content="HTML básico" />
+<meta name="keywords" content="código, HTML, etiqueta, web" />
+</head>
+
+<body>
+<h1>Inscripción</h1>
+<form name = "Inscripción" action = "procesar.php" method = "post" enctype = "multipart">
+<input type = "hidden" name = "idCurso" value = "C-18" />
+
+<label>Nombre:</label><br/>
+	<input type = "text" name = "Nombre" required = "required" size = "30px" maxlength = "40" placeholder = "Tu nombre"/><br/><br/>
+<label>Apellidos:</label><br/>
+	<input type = "text" name = "Apellidos" required = "required" size = "30px" maxlength = "60" placeholder = "Tus apellidos"/><br/><br/>
+<label>Contraseña de acceso:</label><br/>
+	<input type = "password" name = "Contraseña" size = "30px" maxlength = "12" required = "required"/><br/><br/>
+
+
+<label>Turno:</label><br/>
+	<input type = "radio" name = "turno" checked = "checked" value = "mañana">Mañana</input><br/>
+	<input type = "radio" name = "turno" value = "tarde">Tarde</input><br/>
+<br/>
+
+<label>Módulos:</label><br/>
+	<input type = "checkbox" name = "Texto" value = "texto">Texto</input><br/>
+	<input type = "checkbox" name = "Formularios" value = "texto" checked = "checked">Formularios</input><br/>
+	<input type = "checkbox" name = "Tablas" value = "texto">Tablas</input><br/>
+<br/>
+
+<label>Provincia</label><br/>
+<select name = "Provincia" size = "4"/>
+	<option value = "Valencia">Valencia</option>
+	<option value = "Pamplona">Pamplona</option>
+	<option value = "Madrid">Madrid</option>
+	<option value = "Barcelona">Barcelona</option>
+</select><br/><br/>
+
+<label>Nivel (puedes elegir varios)</label><br/>
+<select name = "Nivel" multiple = "multiple" size = "3"/>
+	<option value = "Básico" selected = "selected">Básico</option>
+	<option value = "Medio">Medio</option>
+	<option value = "Avanzado">Avanzado</option>
+</select><br/><br/>
+	
+<label>Comentarios</label><br/>
+	<textarea name = "Comentarios"/></textarea><br/><br/>
+	
+<label>Condiciones</label><br/>
+	<textarea name = "Condiciones" readonly = "readonly" 
+	placeholder = "La plaza queda confirmada cuando el 
+	servidor procese este formulario"/></textarea><br/><br/>
+
+<label>Justificante</label><br/>
+	<input type = "file" name = "Justificante"/></input><br/>
+	
+<input Style = "color:white; background-color:blue;" 
+type = "submit" name = "BInscribirme" 
+value = "Inscribirme"/>
+
+<input Style = "color:blue; background-color:white;"
+type = "reset" name = "BEmpezar de nuevo" 
+value = "Empezar de nuevo"/>
+</form>
